@@ -1,4 +1,4 @@
-# Local Store E-commerce Platform
+# Simple E-commerce Platform
 
 A modern, full-stack e-commerce platform built for a single fashion brand. Features a complete shopping experience with product browsing, cart management, secure checkout, order tracking, and an admin dashboard for order management.
 
